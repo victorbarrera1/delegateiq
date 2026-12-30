@@ -1,0 +1,4701 @@
+{
+  "revision": "4c1bbd3dc0d736623bba563e56cfd8666f85daac",
+  "feature_hash": "5e0021f7fc854cab2134ead27d92249070c8b1f2dab87d4e15458496c9357c14",
+  "patterns": [
+    "[A-Za-z0-9]+",
+    "[.!?]",
+    "[0-9]+",
+    "[,;:]",
+    "\\band\\b",
+    "\\b(each|every|all|per)\\b",
+    "\\b(create|write|save|send|update|add)\\b"
+  ],
+  "drop": "multi[- ]?agent|sub[- ]?agent|delegat|orchestrat|main agent|shared workspace",
+  "mark": "Task-Solving Rationable with Sub-task Decomposition:",
+  "model": {
+    "w": [
+      0.0018360262094553532,
+      0.003740530994980614,
+      -0.013900982705093873,
+      0.007034885577292756,
+      0.03171374829878923,
+      -0.009575022576418542,
+      -0.014709685253692666
+    ],
+    "b": -1.1800490595301574
+  },
+  "reports": {
+    "Total": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            47,
+            24,
+            6
+          ],
+          [
+            39,
+            41,
+            9
+          ]
+        ],
+        "classes": [
+          {
+            "support": 71,
+            "precision": 0.5465116279069767,
+            "recall": 0.6619718309859155,
+            "f1": 0.5987261146496815
+          },
+          {
+            "support": 80,
+            "precision": 0.6307692307692307,
+            "recall": 0.5125,
+            "f1": 0.5655172413793104
+          }
+        ],
+        "macroF1": 0.582121678014496,
+        "automated": 151,
+        "reviewed": 15,
+        "coverage": 0.9096385542168675,
+        "recall_all": 0.4606741573033708,
+        "recall_auto": 0.5125,
+        "omission_auto": 0.2582781456953642,
+        "omission_direct": 0.45348837209302323
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            42,
+            21,
+            14
+          ],
+          [
+            30,
+            39,
+            20
+          ]
+        ],
+        "classes": [
+          {
+            "support": 63,
+            "precision": 0.5833333333333334,
+            "recall": 0.6666666666666666,
+            "f1": 0.6222222222222222
+          },
+          {
+            "support": 69,
+            "precision": 0.65,
+            "recall": 0.5652173913043478,
+            "f1": 0.6046511627906976
+          }
+        ],
+        "macroF1": 0.6134366925064599,
+        "automated": 132,
+        "reviewed": 34,
+        "coverage": 0.7951807228915663,
+        "recall_all": 0.43820224719101125,
+        "recall_auto": 0.5652173913043478,
+        "omission_auto": 0.22727272727272727,
+        "omission_direct": 0.4166666666666667
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            34,
+            17,
+            26
+          ],
+          [
+            23,
+            33,
+            33
+          ]
+        ],
+        "classes": [
+          {
+            "support": 51,
+            "precision": 0.5964912280701754,
+            "recall": 0.6666666666666666,
+            "f1": 0.6296296296296297
+          },
+          {
+            "support": 56,
+            "precision": 0.66,
+            "recall": 0.5892857142857143,
+            "f1": 0.6226415094339622
+          }
+        ],
+        "macroF1": 0.6261355695317959,
+        "automated": 107,
+        "reviewed": 59,
+        "coverage": 0.6445783132530121,
+        "recall_all": 0.3707865168539326,
+        "recall_auto": 0.5892857142857143,
+        "omission_auto": 0.21495327102803738,
+        "omission_direct": 0.40350877192982454
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            51,
+            26,
+            0
+          ],
+          [
+            42,
+            47,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 77,
+            "precision": 0.5483870967741935,
+            "recall": 0.6623376623376623,
+            "f1": 0.6
+          },
+          {
+            "support": 89,
+            "precision": 0.6438356164383562,
+            "recall": 0.5280898876404494,
+            "f1": 0.5802469135802469
+          }
+        ],
+        "macroF1": 0.5901234567901235,
+        "automated": 166,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.5280898876404494,
+        "recall_auto": 0.5280898876404494,
+        "omission_auto": 0.25301204819277107,
+        "omission_direct": 0.45161290322580644
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            77,
+            0,
+            0
+          ],
+          [
+            89,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 77,
+            "precision": 0.463855421686747,
+            "recall": 1.0,
+            "f1": 0.6337448559670782
+          },
+          {
+            "support": 89,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.3168724279835391,
+        "automated": 166,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.536144578313253,
+        "omission_direct": 0.536144578313253
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            77,
+            0
+          ],
+          [
+            0,
+            89,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 77,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 89,
+            "precision": 0.536144578313253,
+            "recall": 1.0,
+            "f1": 0.6980392156862745
+          }
+        ],
+        "macroF1": 0.34901960784313724,
+        "automated": 166,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "academic_research": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            8,
+            7,
+            1
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.1111111111111111,
+            "recall": 0.2,
+            "f1": 0.14285714285714285
+          },
+          {
+            "support": 15,
+            "precision": 0.6363636363636364,
+            "recall": 0.4666666666666667,
+            "f1": 0.5384615384615384
+          }
+        ],
+        "macroF1": 0.34065934065934067,
+        "automated": 20,
+        "reviewed": 1,
+        "coverage": 0.9523809523809523,
+        "recall_all": 0.4375,
+        "recall_auto": 0.4666666666666667,
+        "omission_auto": 0.4,
+        "omission_direct": 0.8888888888888888
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            7,
+            7,
+            2
+          ]
+        ],
+        "classes": [
+          {
+            "support": 4,
+            "precision": 0.125,
+            "recall": 0.25,
+            "f1": 0.16666666666666666
+          },
+          {
+            "support": 14,
+            "precision": 0.7,
+            "recall": 0.5,
+            "f1": 0.5833333333333334
+          }
+        ],
+        "macroF1": 0.375,
+        "automated": 18,
+        "reviewed": 3,
+        "coverage": 0.8571428571428571,
+        "recall_all": 0.4375,
+        "recall_auto": 0.5,
+        "omission_auto": 0.3888888888888889,
+        "omission_direct": 0.875
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            6,
+            7
+          ]
+        ],
+        "classes": [
+          {
+            "support": 4,
+            "precision": 0.25,
+            "recall": 0.25,
+            "f1": 0.25
+          },
+          {
+            "support": 9,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666
+          }
+        ],
+        "macroF1": 0.4583333333333333,
+        "automated": 13,
+        "reviewed": 8,
+        "coverage": 0.6190476190476191,
+        "recall_all": 0.375,
+        "recall_auto": 0.6666666666666666,
+        "omission_auto": 0.23076923076923078,
+        "omission_direct": 0.75
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            9,
+            7,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.1,
+            "recall": 0.2,
+            "f1": 0.13333333333333333
+          },
+          {
+            "support": 16,
+            "precision": 0.6363636363636364,
+            "recall": 0.4375,
+            "f1": 0.5185185185185185
+          }
+        ],
+        "macroF1": 0.3259259259259259,
+        "automated": 21,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.4375,
+        "recall_auto": 0.4375,
+        "omission_auto": 0.42857142857142855,
+        "omission_direct": 0.9
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            16,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.23809523809523808,
+            "recall": 1.0,
+            "f1": 0.38461538461538464
+          },
+          {
+            "support": 16,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.19230769230769232,
+        "automated": 21,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.7619047619047619,
+        "omission_direct": 0.7619047619047619
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 16,
+            "precision": 0.7619047619047619,
+            "recall": 1.0,
+            "f1": 0.8648648648648649
+          }
+        ],
+        "macroF1": 0.43243243243243246,
+        "automated": 21,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "e-commerce": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            5,
+            1,
+            0
+          ],
+          [
+            7,
+            6,
+            2
+          ]
+        ],
+        "classes": [
+          {
+            "support": 6,
+            "precision": 0.4166666666666667,
+            "recall": 0.8333333333333334,
+            "f1": 0.5555555555555556
+          },
+          {
+            "support": 13,
+            "precision": 0.8571428571428571,
+            "recall": 0.46153846153846156,
+            "f1": 0.6
+          }
+        ],
+        "macroF1": 0.5777777777777777,
+        "automated": 19,
+        "reviewed": 2,
+        "coverage": 0.9047619047619048,
+        "recall_all": 0.4,
+        "recall_auto": 0.46153846153846156,
+        "omission_auto": 0.3684210526315789,
+        "omission_direct": 0.5833333333333334
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            5,
+            1,
+            0
+          ],
+          [
+            6,
+            6,
+            3
+          ]
+        ],
+        "classes": [
+          {
+            "support": 6,
+            "precision": 0.45454545454545453,
+            "recall": 0.8333333333333334,
+            "f1": 0.5882352941176471
+          },
+          {
+            "support": 12,
+            "precision": 0.8571428571428571,
+            "recall": 0.5,
+            "f1": 0.631578947368421
+          }
+        ],
+        "macroF1": 0.609907120743034,
+        "automated": 18,
+        "reviewed": 3,
+        "coverage": 0.8571428571428571,
+        "recall_all": 0.4,
+        "recall_auto": 0.5,
+        "omission_auto": 0.3333333333333333,
+        "omission_direct": 0.5454545454545454
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            5,
+            0,
+            1
+          ],
+          [
+            6,
+            6,
+            3
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.45454545454545453,
+            "recall": 1.0,
+            "f1": 0.625
+          },
+          {
+            "support": 12,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          }
+        ],
+        "macroF1": 0.6458333333333333,
+        "automated": 17,
+        "reviewed": 4,
+        "coverage": 0.8095238095238095,
+        "recall_all": 0.4,
+        "recall_auto": 0.5,
+        "omission_auto": 0.35294117647058826,
+        "omission_direct": 0.5454545454545454
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            5,
+            1,
+            0
+          ],
+          [
+            8,
+            7,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 6,
+            "precision": 0.38461538461538464,
+            "recall": 0.8333333333333334,
+            "f1": 0.5263157894736842
+          },
+          {
+            "support": 15,
+            "precision": 0.875,
+            "recall": 0.4666666666666667,
+            "f1": 0.6086956521739131
+          }
+        ],
+        "macroF1": 0.5675057208237986,
+        "automated": 21,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.4666666666666667,
+        "recall_auto": 0.4666666666666667,
+        "omission_auto": 0.38095238095238093,
+        "omission_direct": 0.6153846153846154
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 6,
+            "precision": 0.2857142857142857,
+            "recall": 1.0,
+            "f1": 0.4444444444444444
+          },
+          {
+            "support": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.2222222222222222,
+        "automated": 21,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.7142857142857143,
+        "omission_direct": 0.7142857142857143
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            15,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 6,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 15,
+            "precision": 0.7142857142857143,
+            "recall": 1.0,
+            "f1": 0.8333333333333334
+          }
+        ],
+        "macroF1": 0.4166666666666667,
+        "automated": 21,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "enterprise_data_warehouse": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            23,
+            7,
+            2
+          ],
+          [
+            4,
+            9,
+            2
+          ]
+        ],
+        "classes": [
+          {
+            "support": 30,
+            "precision": 0.8518518518518519,
+            "recall": 0.7666666666666667,
+            "f1": 0.8070175438596491
+          },
+          {
+            "support": 13,
+            "precision": 0.5625,
+            "recall": 0.6923076923076923,
+            "f1": 0.6206896551724138
+          }
+        ],
+        "macroF1": 0.7138535995160314,
+        "automated": 43,
+        "reviewed": 4,
+        "coverage": 0.9148936170212766,
+        "recall_all": 0.6,
+        "recall_auto": 0.6923076923076923,
+        "omission_auto": 0.09302325581395349,
+        "omission_direct": 0.14814814814814814
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            20,
+            6,
+            6
+          ],
+          [
+            3,
+            8,
+            4
+          ]
+        ],
+        "classes": [
+          {
+            "support": 26,
+            "precision": 0.8695652173913043,
+            "recall": 0.7692307692307693,
+            "f1": 0.8163265306122449
+          },
+          {
+            "support": 11,
+            "precision": 0.5714285714285714,
+            "recall": 0.7272727272727273,
+            "f1": 0.64
+          }
+        ],
+        "macroF1": 0.7281632653061225,
+        "automated": 37,
+        "reviewed": 10,
+        "coverage": 0.7872340425531915,
+        "recall_all": 0.5333333333333333,
+        "recall_auto": 0.7272727272727273,
+        "omission_auto": 0.08108108108108109,
+        "omission_direct": 0.13043478260869565
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            13,
+            4,
+            15
+          ],
+          [
+            2,
+            6,
+            7
+          ]
+        ],
+        "classes": [
+          {
+            "support": 17,
+            "precision": 0.8666666666666667,
+            "recall": 0.7647058823529411,
+            "f1": 0.8125
+          },
+          {
+            "support": 8,
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.6666666666666666
+          }
+        ],
+        "macroF1": 0.7395833333333333,
+        "automated": 25,
+        "reviewed": 22,
+        "coverage": 0.5319148936170213,
+        "recall_all": 0.4,
+        "recall_auto": 0.75,
+        "omission_auto": 0.08,
+        "omission_direct": 0.13333333333333333
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            24,
+            8,
+            0
+          ],
+          [
+            4,
+            11,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 32,
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1": 0.8
+          },
+          {
+            "support": 15,
+            "precision": 0.5789473684210527,
+            "recall": 0.7333333333333333,
+            "f1": 0.6470588235294118
+          }
+        ],
+        "macroF1": 0.723529411764706,
+        "automated": 47,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.7333333333333333,
+        "recall_auto": 0.7333333333333333,
+        "omission_auto": 0.0851063829787234,
+        "omission_direct": 0.14285714285714285
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            32,
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 32,
+            "precision": 0.6808510638297872,
+            "recall": 1.0,
+            "f1": 0.810126582278481
+          },
+          {
+            "support": 15,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.4050632911392405,
+        "automated": 47,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.3191489361702128,
+        "omission_direct": 0.3191489361702128
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            15,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 32,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 15,
+            "precision": 0.3191489361702128,
+            "recall": 1.0,
+            "f1": 0.4838709677419355
+          }
+        ],
+        "macroF1": 0.24193548387096775,
+        "automated": 47,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "food_and_catering": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6
+          },
+          {
+            "support": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333
+          }
+        ],
+        "macroF1": 0.4666666666666667,
+        "automated": 8,
+        "reviewed": 3,
+        "coverage": 0.7272727272727273,
+        "recall_all": 0.25,
+        "recall_auto": 0.3333333333333333,
+        "omission_auto": 0.25,
+        "omission_direct": 0.4
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "classes": [
+          {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          {
+            "support": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        ],
+        "macroF1": 0.5,
+        "automated": 4,
+        "reviewed": 7,
+        "coverage": 0.36363636363636365,
+        "recall_all": 0.25,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "classes": [
+          {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          {
+            "support": 1,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        ],
+        "macroF1": 0.5,
+        "automated": 4,
+        "reviewed": 7,
+        "coverage": 0.36363636363636365,
+        "recall_all": 0.25,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 7,
+            "precision": 0.7142857142857143,
+            "recall": 0.7142857142857143,
+            "f1": 0.7142857142857143
+          },
+          {
+            "support": 4,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          }
+        ],
+        "macroF1": 0.6071428571428572,
+        "automated": 11,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.5,
+        "recall_auto": 0.5,
+        "omission_auto": 0.18181818181818182,
+        "omission_direct": 0.2857142857142857
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 7,
+            "precision": 0.6363636363636364,
+            "recall": 1.0,
+            "f1": 0.7777777777777778
+          },
+          {
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.3888888888888889,
+        "automated": 11,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.36363636363636365,
+        "omission_direct": 0.36363636363636365
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 4,
+            "precision": 0.36363636363636365,
+            "recall": 1.0,
+            "f1": 0.5333333333333333
+          }
+        ],
+        "macroF1": 0.26666666666666666,
+        "automated": 11,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "learning_management_system": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            6,
+            3,
+            1
+          ],
+          [
+            17,
+            5,
+            3
+          ]
+        ],
+        "classes": [
+          {
+            "support": 9,
+            "precision": 0.2608695652173913,
+            "recall": 0.6666666666666666,
+            "f1": 0.375
+          },
+          {
+            "support": 22,
+            "precision": 0.625,
+            "recall": 0.22727272727272727,
+            "f1": 0.3333333333333333
+          }
+        ],
+        "macroF1": 0.35416666666666663,
+        "automated": 31,
+        "reviewed": 4,
+        "coverage": 0.8857142857142857,
+        "recall_all": 0.2,
+        "recall_auto": 0.22727272727272727,
+        "omission_auto": 0.5483870967741935,
+        "omission_direct": 0.7391304347826086
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            6,
+            3,
+            1
+          ],
+          [
+            13,
+            5,
+            7
+          ]
+        ],
+        "classes": [
+          {
+            "support": 9,
+            "precision": 0.3157894736842105,
+            "recall": 0.6666666666666666,
+            "f1": 0.42857142857142855
+          },
+          {
+            "support": 18,
+            "precision": 0.625,
+            "recall": 0.2777777777777778,
+            "f1": 0.38461538461538464
+          }
+        ],
+        "macroF1": 0.4065934065934066,
+        "automated": 27,
+        "reviewed": 8,
+        "coverage": 0.7714285714285715,
+        "recall_all": 0.2,
+        "recall_auto": 0.2777777777777778,
+        "omission_auto": 0.48148148148148145,
+        "omission_direct": 0.6842105263157895
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            6,
+            3,
+            1
+          ],
+          [
+            11,
+            2,
+            12
+          ]
+        ],
+        "classes": [
+          {
+            "support": 9,
+            "precision": 0.35294117647058826,
+            "recall": 0.6666666666666666,
+            "f1": 0.46153846153846156
+          },
+          {
+            "support": 13,
+            "precision": 0.4,
+            "recall": 0.15384615384615385,
+            "f1": 0.2222222222222222
+          }
+        ],
+        "macroF1": 0.3418803418803419,
+        "automated": 22,
+        "reviewed": 13,
+        "coverage": 0.6285714285714286,
+        "recall_all": 0.08,
+        "recall_auto": 0.15384615384615385,
+        "omission_auto": 0.5,
+        "omission_direct": 0.6470588235294118
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            18,
+            7,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 10,
+            "precision": 0.25,
+            "recall": 0.6,
+            "f1": 0.35294117647058826
+          },
+          {
+            "support": 25,
+            "precision": 0.6363636363636364,
+            "recall": 0.28,
+            "f1": 0.3888888888888889
+          }
+        ],
+        "macroF1": 0.3709150326797386,
+        "automated": 35,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.28,
+        "recall_auto": 0.28,
+        "omission_auto": 0.5142857142857142,
+        "omission_direct": 0.75
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            25,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 10,
+            "precision": 0.2857142857142857,
+            "recall": 1.0,
+            "f1": 0.4444444444444444
+          },
+          {
+            "support": 25,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.2222222222222222,
+        "automated": 35,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.7142857142857143,
+        "omission_direct": 0.7142857142857143
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            25,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 25,
+            "precision": 0.7142857142857143,
+            "recall": 1.0,
+            "f1": 0.8333333333333334
+          }
+        ],
+        "macroF1": 0.4166666666666667,
+        "automated": 35,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "railway_system": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "macroF1": 0.5,
+        "automated": 5,
+        "reviewed": 1,
+        "coverage": 0.8333333333333334,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "macroF1": 0.5,
+        "automated": 5,
+        "reviewed": 1,
+        "coverage": 0.8333333333333334,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "macroF1": 0.5,
+        "automated": 5,
+        "reviewed": 1,
+        "coverage": 0.8333333333333334,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          {
+            "support": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        ],
+        "macroF1": 1.0,
+        "automated": 6,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 1,
+            "precision": 0.16666666666666666,
+            "recall": 1.0,
+            "f1": 0.2857142857142857
+          },
+          {
+            "support": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.14285714285714285,
+        "automated": 6,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.8333333333333334,
+        "omission_direct": 0.8333333333333334
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 5,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091
+          }
+        ],
+        "macroF1": 0.45454545454545453,
+        "automated": 6,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "stock_market": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            8,
+            3,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 11,
+            "precision": 1.0,
+            "recall": 0.7272727272727273,
+            "f1": 0.8421052631578947
+          },
+          {
+            "support": 5,
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1": 0.7692307692307693
+          }
+        ],
+        "macroF1": 0.8056680161943319,
+        "automated": 16,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            8,
+            3,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 11,
+            "precision": 1.0,
+            "recall": 0.7272727272727273,
+            "f1": 0.8421052631578947
+          },
+          {
+            "support": 5,
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1": 0.7692307692307693
+          }
+        ],
+        "macroF1": 0.8056680161943319,
+        "automated": 16,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            7,
+            2,
+            2
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 9,
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1": 0.875
+          },
+          {
+            "support": 5,
+            "precision": 0.7142857142857143,
+            "recall": 1.0,
+            "f1": 0.8333333333333334
+          }
+        ],
+        "macroF1": 0.8541666666666667,
+        "automated": 14,
+        "reviewed": 2,
+        "coverage": 0.875,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            8,
+            3,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 11,
+            "precision": 1.0,
+            "recall": 0.7272727272727273,
+            "f1": 0.8421052631578947
+          },
+          {
+            "support": 5,
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1": 0.7692307692307693
+          }
+        ],
+        "macroF1": 0.8056680161943319,
+        "automated": 16,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": 0.0
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 11,
+            "precision": 0.6875,
+            "recall": 1.0,
+            "f1": 0.8148148148148148
+          },
+          {
+            "support": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.4074074074074074,
+        "automated": 16,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.3125,
+        "omission_direct": 0.3125
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 11,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 5,
+            "precision": 0.3125,
+            "recall": 1.0,
+            "f1": 0.47619047619047616
+          }
+        ],
+        "macroF1": 0.23809523809523808,
+        "automated": 16,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    },
+    "video_platform": {
+      "Revisi\u00f3n 10%": {
+        "matrix": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857142857142857
+          },
+          {
+            "support": 4,
+            "precision": 0.42857142857142855,
+            "recall": 0.75,
+            "f1": 0.5454545454545454
+          }
+        ],
+        "macroF1": 0.41558441558441556,
+        "automated": 9,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.75,
+        "recall_auto": 0.75,
+        "omission_auto": 0.1111111111111111,
+        "omission_direct": 0.5
+      },
+      "Revisi\u00f3n 25%": {
+        "matrix": [
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "classes": [
+          {
+            "support": 4,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333
+          },
+          {
+            "support": 3,
+            "precision": 0.4,
+            "recall": 0.6666666666666666,
+            "f1": 0.5
+          }
+        ],
+        "macroF1": 0.41666666666666663,
+        "automated": 7,
+        "reviewed": 2,
+        "coverage": 0.7777777777777778,
+        "recall_all": 0.5,
+        "recall_auto": 0.6666666666666666,
+        "omission_auto": 0.14285714285714285,
+        "omission_direct": 0.5
+      },
+      "Revisi\u00f3n 40%": {
+        "matrix": [
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "classes": [
+          {
+            "support": 4,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333
+          },
+          {
+            "support": 3,
+            "precision": 0.4,
+            "recall": 0.6666666666666666,
+            "f1": 0.5
+          }
+        ],
+        "macroF1": 0.41666666666666663,
+        "automated": 7,
+        "reviewed": 2,
+        "coverage": 0.7777777777777778,
+        "recall_all": 0.5,
+        "recall_auto": 0.6666666666666666,
+        "omission_auto": 0.14285714285714285,
+        "omission_direct": 0.5
+      },
+      "Inicial": {
+        "matrix": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857142857142857
+          },
+          {
+            "support": 4,
+            "precision": 0.42857142857142855,
+            "recall": 0.75,
+            "f1": 0.5454545454545454
+          }
+        ],
+        "macroF1": 0.41558441558441556,
+        "automated": 9,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.75,
+        "recall_auto": 0.75,
+        "omission_auto": 0.1111111111111111,
+        "omission_direct": 0.5
+      },
+      "Nunca": {
+        "matrix": [
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.5555555555555556,
+            "recall": 1.0,
+            "f1": 0.7142857142857143
+          },
+          {
+            "support": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "macroF1": 0.35714285714285715,
+        "automated": 9,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 0.0,
+        "recall_auto": 0.0,
+        "omission_auto": 0.4444444444444444,
+        "omission_direct": 0.4444444444444444
+      },
+      "Siempre": {
+        "matrix": [
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ],
+        "classes": [
+          {
+            "support": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "support": 4,
+            "precision": 0.4444444444444444,
+            "recall": 1.0,
+            "f1": 0.6153846153846154
+          }
+        ],
+        "macroF1": 0.3076923076923077,
+        "automated": 9,
+        "reviewed": 0,
+        "coverage": 1.0,
+        "recall_all": 1.0,
+        "recall_auto": 1.0,
+        "omission_auto": 0.0,
+        "omission_direct": null
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "academic-literature-review",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7085591989644426,
+      "uncertainty": 0.5828816020711147
+    },
+    {
+      "id": "academic-presentation-builder",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7667243744942878,
+      "uncertainty": 0.4665512510114245
+    },
+    {
+      "id": "arxiv-conference-prep",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4089918546330019,
+      "uncertainty": 0.8179837092660038
+    },
+    {
+      "id": "arxiv-federated-learning-notion",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4136954477236065,
+      "uncertainty": 0.827390895447213
+    },
+    {
+      "id": "arxiv-latex-analysis-notion-word",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4204129770034177,
+      "uncertainty": 0.8408259540068354
+    },
+    {
+      "id": "arxiv-latex-reasoning-gsheet",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.39531854175606346,
+      "uncertainty": 0.7906370835121269
+    },
+    {
+      "id": "arxiv-latex-review-notion-word",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3764978972241086,
+      "uncertainty": 0.7529957944482172
+    },
+    {
+      "id": "arxiv-research-pipeline-notion-excel",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.39156878345378976,
+      "uncertainty": 0.7831375669075795
+    },
+    {
+      "id": "arxiv-research-report",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.46539860243293846,
+      "uncertainty": 0.9307972048658769
+    },
+    {
+      "id": "arxiv-research-tracker-notion",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.609406100142689,
+      "uncertainty": 0.7811877997146219
+    },
+    {
+      "id": "arxiv-survey-presentation",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7008783512334873,
+      "uncertainty": 0.5982432975330254
+    },
+    {
+      "id": "playwright-arxiv-review-criteria-word-gsheet",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.48813841192190105,
+      "uncertainty": 0.9762768238438021
+    },
+    {
+      "id": "scholarly-arxiv-survey-word-notion-gcal",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4055949329195433,
+      "uncertainty": 0.8111898658390866
+    },
+    {
+      "id": "terminal-arxiv-latex-fetch-excel-notion",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5941992337904001,
+      "uncertainty": 0.8116015324191999
+    },
+    {
+      "id": "terminal-arxiv-latex-pdf-gsheet-word",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.8003979205011867,
+      "uncertainty": 0.3992041589976265
+    },
+    {
+      "id": "terminal-arxiv-scholarly-notion-word-excel",
+      "domain": "academic_research",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.658943309263645,
+      "uncertainty": 0.6821133814727101
+    },
+    {
+      "id": "arxiv-lit-review-gsheet",
+      "domain": "academic_research",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.553028951458721,
+      "uncertainty": 0.893942097082558
+    },
+    {
+      "id": "arxiv-reading-plan-excel-gcal-email",
+      "domain": "academic_research",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6436160165616407,
+      "uncertainty": 0.7127679668767186
+    },
+    {
+      "id": "research-data-archival-compliance",
+      "domain": "academic_research",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6871334436377388,
+      "uncertainty": 0.6257331127245225
+    },
+    {
+      "id": "research-lab-publication-pipeline",
+      "domain": "academic_research",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.8275333159222427,
+      "uncertainty": 0.3449333681555147
+    },
+    {
+      "id": "scholarly-arxiv-cross-reference",
+      "domain": "academic_research",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.36715233659782304,
+      "uncertainty": 0.7343046731956461
+    },
+    {
+      "id": "ecommerce-commodity-impact",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5880042806230492,
+      "uncertainty": 0.8239914387539016
+    },
+    {
+      "id": "ecommerce-market-benchmark",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5112507799586491,
+      "uncertainty": 0.9774984400827018
+    },
+    {
+      "id": "fetch-wc-inventory-forecast-excel-gcal-email",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3760710561335066,
+      "uncertainty": 0.7521421122670132
+    },
+    {
+      "id": "fetch-wc-yf-financial-excel-word-email",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.34999858142993184,
+      "uncertainty": 0.6999971628598637
+    },
+    {
+      "id": "gsheet-woocommerce-inventory",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4565014893592026,
+      "uncertainty": 0.9130029787184052
+    },
+    {
+      "id": "pw-wc-coupon-effectiveness-gsheet-email",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.33992728367964464,
+      "uncertainty": 0.6798545673592893
+    },
+    {
+      "id": "terminal-wc-excel-gsheet-gcal-email",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6205298412715328,
+      "uncertainty": 0.7589403174569345
+    },
+    {
+      "id": "terminal-wc-pw-pricing-excel-word-gcal",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6275363037293918,
+      "uncertainty": 0.7449273925412163
+    },
+    {
+      "id": "terminal-wc-sf-revenue-reconcile-excel-ppt",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6728630225068656,
+      "uncertainty": 0.6542739549862688
+    },
+    {
+      "id": "terminal-wc-yf-ppt-notion-email",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7062144906891619,
+      "uncertainty": 0.5875710186216763
+    },
+    {
+      "id": "wc-competitor-pw-pricing-excel-gcal",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3923126863606048,
+      "uncertainty": 0.7846253727212096
+    },
+    {
+      "id": "wc-inventory-gold-repricing",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6228008258727267,
+      "uncertainty": 0.7543983482545467
+    },
+    {
+      "id": "wc-product-review-analysis-gform-gcal",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.41045974986622125,
+      "uncertainty": 0.8209194997324425
+    },
+    {
+      "id": "wc-product-review-excel-notion",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3521021774698112,
+      "uncertainty": 0.7042043549396224
+    },
+    {
+      "id": "wc-tax-compliance-excel-gcal-gform",
+      "domain": "e-commerce",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4851959803888292,
+      "uncertainty": 0.9703919607776584
+    },
+    {
+      "id": "pw-wc-review-analysis-excel-notion",
+      "domain": "e-commerce",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4169770773843677,
+      "uncertainty": 0.8339541547687354
+    },
+    {
+      "id": "wc-category-performance-ppt",
+      "domain": "e-commerce",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.36267980071670003,
+      "uncertainty": 0.7253596014334001
+    },
+    {
+      "id": "wc-coupon-performance-notion-ppt",
+      "domain": "e-commerce",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4074165503722867,
+      "uncertainty": 0.8148331007445734
+    },
+    {
+      "id": "wc-inventory-alert-gcal",
+      "domain": "e-commerce",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3531253703587445,
+      "uncertainty": 0.706250740717489
+    },
+    {
+      "id": "wc-inventory-reorder-forecast",
+      "domain": "e-commerce",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5663282174694106,
+      "uncertainty": 0.8673435650611787
+    },
+    {
+      "id": "wc-order-monthly-ppt-gcal",
+      "domain": "e-commerce",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.32118855612504893,
+      "uncertainty": 0.6423771122500979
+    },
+    {
+      "id": "customer-satisfaction-analytics-framework",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7038834950461026,
+      "uncertainty": 0.5922330099077948
+    },
+    {
+      "id": "fetch-email-gcal-scheduler-excel-word",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.44358797288467555,
+      "uncertainty": 0.8871759457693511
+    },
+    {
+      "id": "fetch-notion-monitoring",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5080292881901666,
+      "uncertainty": 0.9839414236196669
+    },
+    {
+      "id": "fetch-sf-hr-benchmark-excel-word",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6306240103699657,
+      "uncertainty": 0.7387519792600685
+    },
+    {
+      "id": "financial-audit-cross-system-reconciliation",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5155690902382908,
+      "uncertainty": 0.9688618195234184
+    },
+    {
+      "id": "gform-snowflake-feedback",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6332072992675002,
+      "uncertainty": 0.7335854014649996
+    },
+    {
+      "id": "ppt-snowflake-executive",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5115702858091246,
+      "uncertainty": 0.9768594283817509
+    },
+    {
+      "id": "sf-hr-dept-budget-ppt-email",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.42050372365584787,
+      "uncertainty": 0.8410074473116957
+    },
+    {
+      "id": "sf-sales-product-ranking-ppt",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.47984681377247235,
+      "uncertainty": 0.9596936275449447
+    },
+    {
+      "id": "sf-workforce-compensation-sheet",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.39438226338622095,
+      "uncertainty": 0.7887645267724419
+    },
+    {
+      "id": "supplier-contract-compliance-audit",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5658114474359451,
+      "uncertainty": 0.8683771051281097
+    },
+    {
+      "id": "terminal-sf-arxiv-excel-word-notion",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7252500491423667,
+      "uncertainty": 0.5494999017152666
+    },
+    {
+      "id": "terminal-sf-notion-gform-excel-email",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5702606293394433,
+      "uncertainty": 0.8594787413211133
+    },
+    {
+      "id": "terminal-sf-wc-order-audit-excel-word",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6222965197429022,
+      "uncertainty": 0.7554069605141955
+    },
+    {
+      "id": "terminal-sf-wc-yf-excel-ppt",
+      "domain": "enterprise_data_warehouse",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7393900067450293,
+      "uncertainty": 0.5212199865099414
+    },
+    {
+      "id": "fetch-sf-support-survey-gform-gcal-excel",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5444872249331792,
+      "uncertainty": 0.9110255501336415
+    },
+    {
+      "id": "playwright-sf-hr-benefits-survey-gform-excel",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5347402192343658,
+      "uncertainty": 0.9305195615312685
+    },
+    {
+      "id": "pw-sf-hr-dept-efficiency-excel-gcal",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4207048060080832,
+      "uncertainty": 0.8414096120161664
+    },
+    {
+      "id": "sf-department-budget-analysis",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3976619385027386,
+      "uncertainty": 0.7953238770054772
+    },
+    {
+      "id": "sf-hr-compensation-pdf-notion",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4956055508595872,
+      "uncertainty": 0.9912111017191744
+    },
+    {
+      "id": "sf-hr-education-notion",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.44706792736172934,
+      "uncertainty": 0.8941358547234587
+    },
+    {
+      "id": "sf-hr-education-skills-gform-excel",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5576479249776783,
+      "uncertainty": 0.8847041500446433
+    },
+    {
+      "id": "sf-hr-performance-ppt",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5082281146787455,
+      "uncertainty": 0.983543770642509
+    },
+    {
+      "id": "sf-hr-promotion-review",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4014017093885443,
+      "uncertainty": 0.8028034187770886
+    },
+    {
+      "id": "sf-hr-rating-distribution",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.355217210842674,
+      "uncertainty": 0.710434421685348
+    },
+    {
+      "id": "sf-hr-salary-benchmark-gform-excel-email",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4449335135182147,
+      "uncertainty": 0.8898670270364294
+    },
+    {
+      "id": "sf-hr-salary-overview",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.41812395405698854,
+      "uncertainty": 0.8362479081139771
+    },
+    {
+      "id": "sf-hr-satisfaction-analysis",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3991580800194162,
+      "uncertainty": 0.7983161600388324
+    },
+    {
+      "id": "sf-hr-worklife-notion-excel",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4501520964607813,
+      "uncertainty": 0.9003041929215626
+    },
+    {
+      "id": "sf-quality-assurance-survey",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7554349391480508,
+      "uncertainty": 0.48913012170389836
+    },
+    {
+      "id": "sf-sales-customer-loyalty",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3699757710775733,
+      "uncertainty": 0.7399515421551466
+    },
+    {
+      "id": "sf-sales-discount-analysis",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3807702419982191,
+      "uncertainty": 0.7615404839964383
+    },
+    {
+      "id": "sf-sales-discount-gsheet-email",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4003659107790152,
+      "uncertainty": 0.8007318215580304
+    },
+    {
+      "id": "sf-sales-monthly-trends",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4302231364047353,
+      "uncertainty": 0.8604462728094706
+    },
+    {
+      "id": "sf-sales-product-ranking-gsheet",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4247304292502143,
+      "uncertainty": 0.8494608585004286
+    },
+    {
+      "id": "sf-sales-region-forecast-gcal-excel",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.48612869879708825,
+      "uncertainty": 0.9722573975941765
+    },
+    {
+      "id": "sf-sales-regional-summary",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3924451379274814,
+      "uncertainty": 0.7848902758549628
+    },
+    {
+      "id": "sf-sales-segment-analysis",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3947458357824196,
+      "uncertainty": 0.7894916715648392
+    },
+    {
+      "id": "sf-sales-segment-word",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4109020573112294,
+      "uncertainty": 0.8218041146224588
+    },
+    {
+      "id": "sf-sales-trend-word-pdf",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.435157576318191,
+      "uncertainty": 0.870315152636382
+    },
+    {
+      "id": "sf-sla-breach-audit",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.47294475052360724,
+      "uncertainty": 0.9458895010472145
+    },
+    {
+      "id": "sf-support-csat-gform-gsheet-email",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4428175032713358,
+      "uncertainty": 0.8856350065426716
+    },
+    {
+      "id": "sf-support-priority-review",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4293639208399759,
+      "uncertainty": 0.8587278416799518
+    },
+    {
+      "id": "sf-ticket-sla-compliance",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4645213503971811,
+      "uncertainty": 0.9290427007943622
+    },
+    {
+      "id": "sf-workforce-diversity-review",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6587657265373444,
+      "uncertainty": 0.6824685469253111
+    },
+    {
+      "id": "support-sla-audit-form",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5973964308889927,
+      "uncertainty": 0.8052071382220145
+    },
+    {
+      "id": "terminal-sf-scholarly-excel-ppt-gcal",
+      "domain": "enterprise_data_warehouse",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.716815176492238,
+      "uncertainty": 0.566369647015524
+    },
+    {
+      "id": "howtocook-scholarly-health-study",
+      "domain": "food_and_catering",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4483705129822682,
+      "uncertainty": 0.8967410259645364
+    },
+    {
+      "id": "howtocook-workshop-materials",
+      "domain": "food_and_catering",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4405072942566587,
+      "uncertainty": 0.8810145885133174
+    },
+    {
+      "id": "playwright-howtocook-nutrition-gsheet-email",
+      "domain": "food_and_catering",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5240766007547588,
+      "uncertainty": 0.9518467984904824
+    },
+    {
+      "id": "terminal-howtocook-gform-excel-notion-email",
+      "domain": "food_and_catering",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7227145987253415,
+      "uncertainty": 0.554570802549317
+    },
+    {
+      "id": "fetch-howtocook-catering-excel-gcal-email",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.676633021859091,
+      "uncertainty": 0.646733956281818
+    },
+    {
+      "id": "howtocook-catering-gform-notion-excel",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4794240006536401,
+      "uncertainty": 0.9588480013072802
+    },
+    {
+      "id": "howtocook-diet-gform-notion-excel",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.43458665899284493,
+      "uncertainty": 0.8691733179856899
+    },
+    {
+      "id": "howtocook-ecommerce-bundle",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4682041840437777,
+      "uncertainty": 0.9364083680875555
+    },
+    {
+      "id": "howtocook-event-catering-excel-word",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.45627712803221765,
+      "uncertainty": 0.9125542560644353
+    },
+    {
+      "id": "howtocook-event-menu-planner",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.633822616459572,
+      "uncertainty": 0.7323547670808559
+    },
+    {
+      "id": "howtocook-weekly-gsheet-gcal",
+      "domain": "food_and_catering",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3929213705799729,
+      "uncertainty": 0.7858427411599458
+    },
+    {
+      "id": "canvas-announcement-summary",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.28409231482194486,
+      "uncertainty": 0.5681846296438897
+    },
+    {
+      "id": "canvas-assignment-deadline-word-gcal",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3192590557546368,
+      "uncertainty": 0.6385181115092736
+    },
+    {
+      "id": "canvas-at-risk-intervention",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4380379452639821,
+      "uncertainty": 0.8760758905279642
+    },
+    {
+      "id": "canvas-course-comparison-word",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3347112456906575,
+      "uncertainty": 0.669422491381315
+    },
+    {
+      "id": "canvas-course-comparison",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.27922430339054877,
+      "uncertainty": 0.5584486067810975
+    },
+    {
+      "id": "canvas-course-feedback",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.38050305333701584,
+      "uncertainty": 0.7610061066740317
+    },
+    {
+      "id": "canvas-course-notion-wiki",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.40510191294435755,
+      "uncertainty": 0.8102038258887151
+    },
+    {
+      "id": "canvas-curriculum-audit",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.43012894498327325,
+      "uncertainty": 0.8602578899665465
+    },
+    {
+      "id": "canvas-enrollment-overview-gsheet-ppt",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3796804687492607,
+      "uncertainty": 0.7593609374985214
+    },
+    {
+      "id": "canvas-enrollment-ppt-gsheet",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5102874028735639,
+      "uncertainty": 0.9794251942528722
+    },
+    {
+      "id": "canvas-faculty-workload-review",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4884280709166402,
+      "uncertainty": 0.9768561418332804
+    },
+    {
+      "id": "canvas-grade-distribution-gform",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3863760316692559,
+      "uncertainty": 0.7727520633385118
+    },
+    {
+      "id": "canvas-grade-equity-excel-word-gcal",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4550675794342922,
+      "uncertainty": 0.9101351588685844
+    },
+    {
+      "id": "canvas-grade-summary",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.25652571443426225,
+      "uncertainty": 0.5130514288685245
+    },
+    {
+      "id": "canvas-grades-gsheet-pdf-email",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4502693300680155,
+      "uncertainty": 0.900538660136031
+    },
+    {
+      "id": "canvas-late-submission-gcal",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.31117831260160006,
+      "uncertainty": 0.6223566252032001
+    },
+    {
+      "id": "canvas-pdf-grade-gsheet",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5984846536506612,
+      "uncertainty": 0.8030306926986777
+    },
+    {
+      "id": "canvas-quiz-analysis-ppt",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5139985628419945,
+      "uncertainty": 0.972002874316011
+    },
+    {
+      "id": "canvas-quiz-item-analysis-word-gcal-email",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.41205360734247887,
+      "uncertainty": 0.8241072146849577
+    },
+    {
+      "id": "canvas-scholarly-curriculum-review",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5781990371876938,
+      "uncertainty": 0.8436019256246123
+    },
+    {
+      "id": "canvas-semester-summary-ppt",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.2838968562024629,
+      "uncertainty": 0.5677937124049258
+    },
+    {
+      "id": "canvas-ta-workload-excel-email",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.29055104830790457,
+      "uncertainty": 0.5811020966158091
+    },
+    {
+      "id": "fetch-canvas-syllabus-benchmark-excel-ppt",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5963971533177552,
+      "uncertainty": 0.8072056933644896
+    },
+    {
+      "id": "terminal-canvas-pdf-excel-notion-gcal",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7927100740217315,
+      "uncertainty": 0.4145798519565369
+    },
+    {
+      "id": "terminal-canvas-wc-excel-ppt-email",
+      "domain": "learning_management_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.9152040671568791,
+      "uncertainty": 0.16959186568624185
+    },
+    {
+      "id": "canvas-assignment-deadline-gcal",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3016446720180268,
+      "uncertainty": 0.6032893440360536
+    },
+    {
+      "id": "canvas-assignment-feedback-gform-word",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.336710784943908,
+      "uncertainty": 0.673421569887816
+    },
+    {
+      "id": "canvas-enrollment-forecast-excel-gform-email",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6125667657648552,
+      "uncertainty": 0.7748664684702895
+    },
+    {
+      "id": "canvas-enrollment-notion",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.22382146680821005,
+      "uncertainty": 0.44764293361642005
+    },
+    {
+      "id": "canvas-enrollment-overview-excel-email",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.29698855998825674,
+      "uncertainty": 0.5939771199765135
+    },
+    {
+      "id": "canvas-enrollment-overview",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.30929830383906654,
+      "uncertainty": 0.6185966076781331
+    },
+    {
+      "id": "canvas-quiz-performance-excel",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3202836992438418,
+      "uncertainty": 0.6405673984876836
+    },
+    {
+      "id": "canvas-quiz-performance-gcal-gform",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5130663800271065,
+      "uncertainty": 0.973867239945787
+    },
+    {
+      "id": "terminal-canvas-gform-gcal-excel-email",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6230052572504235,
+      "uncertainty": 0.7539894854991529
+    },
+    {
+      "id": "terminal-canvas-howtocook-gsheet-notion-email",
+      "domain": "learning_management_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.9447405157182868,
+      "uncertainty": 0.11051896856342647
+    },
+    {
+      "id": "12306-howtocook-team-trip-catering-excel-gcal",
+      "domain": "railway_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6567212236867493,
+      "uncertainty": 0.6865575526265013
+    },
+    {
+      "id": "12306-wc-amazon-product-roadshow-excel-notion",
+      "domain": "railway_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7048963518924268,
+      "uncertainty": 0.5902072962151463
+    },
+    {
+      "id": "12306-wc-supplier-visit-excel-email-gcal",
+      "domain": "railway_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5848839209939632,
+      "uncertainty": 0.8302321580120735
+    },
+    {
+      "id": "12306-yf-investor-roadshow-excel-ppt-email",
+      "domain": "railway_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6887797582317543,
+      "uncertainty": 0.6224404835364914
+    },
+    {
+      "id": "train-route-analysis-excel-word-email",
+      "domain": "railway_system",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6846146613495651,
+      "uncertainty": 0.6307706773008699
+    },
+    {
+      "id": "train-budget-excel-gform-email",
+      "domain": "railway_system",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 2,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4849056753595243,
+      "uncertainty": 0.9698113507190486
+    },
+    {
+      "id": "terminal-yf-canvas-excel-gcal-email",
+      "domain": "stock_market",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5637761034049462,
+      "uncertainty": 0.8724477931901076
+    },
+    {
+      "id": "terminal-yf-wc-excel-word-notion",
+      "domain": "stock_market",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7637812516390907,
+      "uncertainty": 0.47243749672181856
+    },
+    {
+      "id": "yf-portfolio-stress-test-excel-word-gcal",
+      "domain": "stock_market",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5821030626675591,
+      "uncertainty": 0.8357938746648819
+    },
+    {
+      "id": "yf-sector-outlook-report",
+      "domain": "stock_market",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5890135383632628,
+      "uncertainty": 0.8219729232734745
+    },
+    {
+      "id": "yf-stock-volatility-terminal",
+      "domain": "stock_market",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5763320994508618,
+      "uncertainty": 0.8473358010982763
+    },
+    {
+      "id": "fetch-yf-dividend-strategy-gsheet-email",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.40446531375410066,
+      "uncertainty": 0.8089306275082013
+    },
+    {
+      "id": "fetch-yf-macro-portfolio-excel-gcal-email",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5425752668333826,
+      "uncertainty": 0.9148494663332347
+    },
+    {
+      "id": "fetch-yf-portfolio-health-excel-gcal-email",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.3941175823834725,
+      "uncertainty": 0.788235164766945
+    },
+    {
+      "id": "playwright-yf-market-dashboard-gsheet-word",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.58022922042808,
+      "uncertainty": 0.83954155914384
+    },
+    {
+      "id": "yf-dividend-tracker-gcal",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4457761540385894,
+      "uncertainty": 0.8915523080771788
+    },
+    {
+      "id": "yf-financial-health-excel-notion",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4392468108391368,
+      "uncertainty": 0.8784936216782736
+    },
+    {
+      "id": "yf-portfolio-gsheet-pdf-gcal-email",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.43012137853176774,
+      "uncertainty": 0.8602427570635355
+    },
+    {
+      "id": "yf-portfolio-ppt-gcal",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4207165121401939,
+      "uncertainty": 0.8414330242803878
+    },
+    {
+      "id": "yf-portfolio-risk-excel",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.41532561100479276,
+      "uncertainty": 0.8306512220095855
+    },
+    {
+      "id": "yf-sector-rotation-dashboard",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5648886055657664,
+      "uncertainty": 0.8702227888684673
+    },
+    {
+      "id": "yf-stock-comparison-word-gcal",
+      "domain": "stock_market",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.4172393159244788,
+      "uncertainty": 0.8344786318489577
+    },
+    {
+      "id": "yt-12306-tech-conference-travel-notion-excel",
+      "domain": "video_platform",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6912279390525643,
+      "uncertainty": 0.6175441218948714
+    },
+    {
+      "id": "yt-fireship-ppt-gcal-email",
+      "domain": "video_platform",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.24964845758250528,
+      "uncertainty": 0.4992969151650106
+    },
+    {
+      "id": "yt-fireship-tech-report-excel-notion",
+      "domain": "video_platform",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.5537943175610236,
+      "uncertainty": 0.8924113648779528
+    },
+    {
+      "id": "yt-transcript-afrobeat-song-list-excel-email",
+      "domain": "video_platform",
+      "y": 1,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6120002410613778,
+      "uncertainty": 0.7759995178772443
+    },
+    {
+      "id": "yt-fireship-gform-survey-excel-gcal",
+      "domain": "video_platform",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6754609614540317,
+      "uncertainty": 0.6490780770919367
+    },
+    {
+      "id": "yt-ml-repos-github-notion-excel-email",
+      "domain": "video_platform",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.6843179993869799,
+      "uncertainty": 0.6313640012260402
+    },
+    {
+      "id": "yt-top-videos-excel-gcal",
+      "domain": "video_platform",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 0,
+        "Revisi\u00f3n 25%": 0,
+        "Revisi\u00f3n 40%": 0,
+        "Inicial": 0,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": false,
+      "score": 0.32082371884511823,
+      "uncertainty": 0.6416474376902365
+    },
+    {
+      "id": "yt-transcript-music-schedule-gcal-gsheet-word",
+      "domain": "video_platform",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 2,
+        "Revisi\u00f3n 40%": 2,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.549484721504162,
+      "uncertainty": 0.9010305569916759
+    },
+    {
+      "id": "yt-transcript-notion-song-report-gcal-email",
+      "domain": "video_platform",
+      "y": 0,
+      "actions": {
+        "Revisi\u00f3n 10%": 1,
+        "Revisi\u00f3n 25%": 1,
+        "Revisi\u00f3n 40%": 1,
+        "Inicial": 1,
+        "Nunca": 0,
+        "Siempre": 1
+      },
+      "delegate": true,
+      "score": 0.7345698239317509,
+      "uncertainty": 0.5308603521364983
+    }
+  ],
+  "thresholds": {
+    "academic_research": {
+      "10": 0.9578155583875433,
+      "25": 0.8871734595004017,
+      "40": 0.8048690643915659
+    },
+    "e-commerce": {
+      "10": 0.9551597488981114,
+      "25": 0.884515241562631,
+      "40": 0.8423333374700982
+    },
+    "enterprise_data_warehouse": {
+      "10": 0.9740373680717878,
+      "25": 0.925478388339509,
+      "40": 0.8570252382832593
+    },
+    "food_and_catering": {
+      "10": 0.9269710687352993,
+      "25": 0.8571824608489171,
+      "40": 0.8125343163488374
+    },
+    "learning_management_system": {
+      "10": 0.9445023927666883,
+      "25": 0.853637459497061,
+      "40": 0.7874237174193642
+    },
+    "railway_system": {
+      "10": 0.9592093303433163,
+      "25": 0.8996857006905721,
+      "40": 0.854801140763014
+    },
+    "stock_market": {
+      "10": 0.979490359893306,
+      "25": 0.9300442976836398,
+      "40": 0.8836503886142615
+    },
+    "video_platform": {
+      "10": 0.9540357289976742,
+      "25": 0.8728743144300218,
+      "40": 0.8116526426603412
+    }
+  },
+  "final_thresholds": {
+    "10": 0.9518467984904824,
+    "25": 0.8760758905279642,
+    "40": 0.8306512220095855
+  },
+  "action_names": [
+    "Agente \u00fanico",
+    "Delegar",
+    "Revisi\u00f3n humana"
+  ]
+}
